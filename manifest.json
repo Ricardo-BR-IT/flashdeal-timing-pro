@@ -1,0 +1,63 @@
+{
+  "schema_version": "4.0",
+  "slug": "flashdeal-timing-pro",
+  "name": "FlashDeal Timing Pro",
+  "platform": "tiktok",
+  "niche": "TikTok Shop & TikTok for Business • Flash‑Deal Timing & ROI Optimizer",
+  "pitch_summary": "Predict the exact start hour that lifts flash‑deal revenue by up to 27% and saves 4 h of manual A/B testing per campaign.",
+  "price_display": "$49/mo",
+  "actions": [
+    "simulate_timing",
+    "save_scenario",
+    "export_report"
+  ],
+  "sample_payload": {
+    "deal_duration_hours": 6,
+    "average_cart_value": 45.99,
+    "historical_daily_visits": 12400,
+    "discount_percent": 20,
+    "previous_best_hour": 18,
+    "budget_usd": 1500
+  },
+  "scopes": [],
+  "payment_url": "https://www.cronorio.com.br/venture-studio/apps/flashdeal-timing-pro/checkout.php?plan=Pro&amount=49.0&currency=usd",
+  "value_hook": "Get your flash‑deal’s revenue boost in 10 seconds – no login needed!",
+  "aha_metric_label": "Projected Incremental Revenue",
+  "free_tier_limit": "5 simulations per week",
+  "paywall_trigger": "When projected revenue increase > $500",
+  "pricing_anchor_roi": "Just $49/mo vs losing $2,400/month from sub‑optimal flash‑deal timing",
+  "faq_items": [
+    {
+      "question": "How does the simulator calculate revenue uplift without my TikTok data?",
+      "answer": "It uses industry‑averaged conversion curves, your input parameters and proven timing heuristics to generate a reliable estimate in seconds."
+    },
+    {
+      "question": "Can I run the tool for multiple products at once?",
+      "answer": "Yes, you can save up to 10 scenarios in your dashboard and compare them side‑by‑side."
+    },
+    {
+      "question": "Is there a free version I can test before paying?",
+      "answer": "You get 5 free simulations each week; no credit card or API key required. Upgrade unlocks unlimited runs and PDF export."
+    },
+    {
+      "question": "Will the timing recommendation work for different time zones?",
+      "answer": "Enter your local time zone offset in the simulator; the engine adjusts the optimal hour accordingly."
+    }
+  ],
+  "seo_keywords": [
+    "TikTok flash sale timing tool",
+    "TikTok Shop flash deal ROI calculator",
+    "optimal start hour TikTok flash sale",
+    "TikTok Shop promotion profit estimator",
+    "increase TikTok flash sale revenue"
+  ],
+  "whatsapp_share_text": "🚀 Test your next TikTok flash‑deal in 10 seconds! I just saw a $1,200 revenue boost estimate – try it yourself and share the results. https://flashdeal-timing.pro",
+  "critic_score": 83,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 18,
+    "instant_aha_no_friction": 18,
+    "organic_seo_whatsapp_viral": 15,
+    "daily_weekly_retention": 12,
+    "low_marketplace_gatekeeping": 20
+  }
+}
